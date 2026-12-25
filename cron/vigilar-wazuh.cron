@@ -1,0 +1,2 @@
+# Vigilante diario de disco y cola de Wazuh (solo avisa, no borra).
+30 7 * * * root /usr/local/bin/vigilar-wazuh.sh >/dev/null 2>&1

@@ -1,0 +1,3 @@
+# Limpieza mensual de logs de Wazuh con más de 30 días.
+# Revisa antes la simulación: sudo limpiar-wazuh.sh
+0 5 1 * * root /usr/local/bin/limpiar-wazuh.sh --ejecutar --con-journal >/dev/null 2>&1

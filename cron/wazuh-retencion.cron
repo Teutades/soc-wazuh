@@ -1,0 +1,3 @@
+# Retención mensual: política ISM 30 días y purga acotada de cola vieja.
+# Revisa antes la simulación: sudo wazuh-retencion.sh
+0 6 1 * * root /usr/local/bin/wazuh-retencion.sh --ejecutar --parar-manager >/dev/null 2>&1
