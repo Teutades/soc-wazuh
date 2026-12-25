@@ -1,7 +1,6 @@
 # Caso de estudio: la cola de vulnerabilidades que llenó el disco
 
-Caso real, anonimizado: sin cliente, sin direcciones y sin nombres de equipo.
-Sirve para reconocer el patrón antes de reinstalar nada.
+Caso real, sirve para reconocer el patrón antes de reinstalar nada.
 
 ## Síntomas
 
