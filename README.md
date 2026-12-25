@@ -1,12 +1,11 @@
 # SOC Wazuh — scripts de operación y mantenimiento
 
-Scripts en castellano para operar un SOC con **Wazuh 4.x** sin que el disco
+Scripts para operar un SOC con **Wazuh 4.x** sin que el disco
 te despierte un lunes: vigilante diario, retención mensual, limpieza de logs
 y diagnóstico de solo lectura. Nacieron de un caso real —una cola de
 vulnerabilidades que llenó el disco hasta tumbar manager e indexer— contado
 y anonimizado en [`docs/caso-estudio-cola-vulnerabilidades.md`](docs/caso-estudio-cola-vulnerabilidades.md).
 
-> Sin datos de ningún cliente: ni nombres, ni direcciones, ni claves.
 > Todo lo configurable va con marcadores genéricos (`SERVIDOR`,
 > `IP_DEL_MANAGER`, `USUARIO_INDEXER`…) que sustituyes en tu instalación.
 
